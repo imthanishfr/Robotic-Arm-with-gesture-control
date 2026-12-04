@@ -1,0 +1,4 @@
+opencv-contrib-python>=4.10.0
+mediapipe==0.10.21
+pyserial>=3.5
+
