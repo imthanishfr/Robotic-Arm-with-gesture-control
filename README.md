@@ -36,6 +36,21 @@ flowchart TD
     D -->|PWM Signals| E["4-DOF Robotic Arm<br/>Base (P3) · Lift (P9) · Gripper (P10)"]
 ```
 
+## Hardware Prototype & Demo
+
+### Assembled 4-DOF Arm & Electronics
+![Assembled 4-DOF Robotic Arm Prototype](assets/assembled-prototype.jpg)
+
+### Demo Video
+- [Watch Gesture-Controlled Robotic Arm Demo (MP4)](assets/demo-gesture-control.mp4)
+
+<video src="assets/demo-gesture-control.mp4" controls width="100%"></video>
+
+### 3D-Printed Parts & Build Layout
+| Parts & Fasteners Layout | Top-Down Assembly Workspace |
+| :---: | :---: |
+| ![3D Printed Parts Layout](assets/parts-layout.jpg) | ![Top-Down Build Workspace](assets/parts-topdown.jpg) |
+
 ## Mathematical & Control Highlights
 
 | Module | Formulation | Purpose |
@@ -73,6 +88,7 @@ flowchart TD
 ├── gesture_control.py          # Standalone gesture controller variant
 ├── kinematics_engine.py        # DH, FK/IK, Jacobian, Lagrangian dynamics & quintic solver
 ├── arduino_arm_controller.ino  # Arduino Uno/Nano 115200-baud PWM servo firmware
+├── assets/                     # Prototype photos and gesture control demo video
 ├── requirements.txt            # Python dependencies
 └── .gitignore
 ```
@@ -99,3 +115,4 @@ flowchart TD
    ```powershell
    python arm_control.py
    ```
+
